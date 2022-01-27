@@ -1,5 +1,5 @@
 1. Go to [Discord's Developer Portal](https://discord.com/developers/applications)
-2. Select "New Application" and give your Server bot a name. The name isn't too important, but it'd be wise to name it something along the lines of (<Insert Name> Server Status)
+2. Select "New Application" and give your Server bot a name. The name isn't too important, but it'd be wise to name it something along the lines of (\<Insert Name\> Server Status)
 3. Select the bot tab on the left, then click "Add Bot"
 4. Ensure that the following settings are **off**
 * Public Bot
